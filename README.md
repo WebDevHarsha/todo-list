@@ -1,4 +1,18 @@
-# Welcome to your Expo app 👋
+# Todo List App 📋
+
+A beautiful and functional todo list app built with [Expo](https://expo.dev) and React Native.
+
+## Features
+
+- ✅ Add new tasks
+- ✅ Mark tasks as complete/incomplete
+- ✅ Delete individual tasks
+- ✅ Clear all completed tasks
+- ✅ **Data persistence** - Your tasks are saved locally and will persist when you close and reopen the app
+- ✅ Beautiful gradient UI with smooth animations
+- ✅ Cross-platform (iOS, Android, Web)
+
+## Get startedcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
