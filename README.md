@@ -8,9 +8,6 @@ A beautiful and functional todo list app built with [Expo](https://expo.dev) and
 - ✅ Mark tasks as complete/incomplete
 - ✅ Delete individual tasks
 - ✅ Clear all completed tasks
-- ✅ **Data persistence** - Your tasks are saved locally and will persist when you close and reopen the app
-- ✅ Beautiful gradient UI with smooth animations
-- ✅ Cross-platform (iOS, Android, Web)
 
 ## Get startedcome to your Expo app 👋
 
