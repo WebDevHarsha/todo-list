@@ -1,61 +1,52 @@
-# Todo List App 📋
+<div align="center">
 
-A beautiful and functional todo list app built with [Expo](https://expo.dev) and React Native.
+# 📋 My Tasks
 
-## Features
+**A clean, simple to-do app built with Expo and React Native.**
 
-- ✅ Add new tasks
-- ✅ Mark tasks as complete/incomplete
-- ✅ Delete individual tasks
-- ✅ Clear all completed tasks
+*"Sometimes you gotta run before you can walk."*
 
-## Get startedcome to your Expo app 👋
+<img width="300" alt="My Tasks app showing task counters, an input field and a task list" src="https://github.com/user-attachments/assets/751f3e5a-8e5e-403b-ab91-18fcf45c3996" />
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+</div>
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **Quick add:** type a task and tap **+**
+- **One-tap completion:** check tasks off, or uncheck them
+- **Live stats:** see total, done and pending counts at a glance
+- **Easy cleanup:** delete a single task, or use **Clear All**
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Built With
 
-2. Start the app
+- [Expo](https://expo.dev)
+- [React Native](https://reactnative.dev)
+- [Expo Router](https://docs.expo.dev/router/introduction) for file-based routing
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Getting Started
 
-In the output, you'll find options to open the app in a
+### Prerequisites
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- [Node.js](https://nodejs.org) (LTS) and npm
+- [Expo Go](https://expo.dev/go) on your phone, or an Android emulator / iOS simulator
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Installation
 
 ```bash
-npm run reset-project
+git clone https://github.com/WebDevHarsha/todo-list.git
+cd todo-list
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Then scan the QR code to open the app on your phone, or press `a` for Android or `i` for iOS (macOS only).
 
-## Learn more
+## 🤝 Contributing
 
-To learn more about developing your project with Expo, look at the following resources:
+Contributions are welcome:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Fork the repository
+2. Create a branch (`git checkout -b feature/my-feature`)
+3. Commit your changes (`git commit -m "Add my feature"`)
+4. Push the branch (`git push origin feature/my-feature`)
+5. Open a pull request
